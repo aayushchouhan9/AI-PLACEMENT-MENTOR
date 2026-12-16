@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.core.config import settings
-
+ 
 from app.modules.auth.router import router as auth_router
 from app.modules.profile.router import router as profile_router
 from app.modules.resume.router import router as resume_router
